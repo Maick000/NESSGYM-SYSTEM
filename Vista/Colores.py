@@ -1,0 +1,20 @@
+colores = {
+    "c_amarillo" : '#FEB142',
+    "c_amarillob" : '#FFC36C', 
+    "c_amarilloL":"#FEB142",
+    "c_amarilloc" : "#FFF0AF",
+    "c_rojo" : '#8A1111',
+    "c_rojoc" : '#BD3131',
+    "c_vinotinto" : "#641717",
+    "c_vinotintoO" : "#541414",
+    "c_blanco" : "#F0F0EF",
+    "c_gris" : "#dededc",
+    "c_azult" : '#0C2737',
+    "c_azule" : '#556A73',
+    "c_azulM" : "#0C2737",
+    "c_azulO" : "#0b1f2b",
+    "c_azulC" : "#1b3c4f",
+    "c_azulCl": '#556A73',
+    "c_amarilloP": "#FAFADC",
+    "c_azul_gris" : "#556A73"
+}
